@@ -1,0 +1,27 @@
+{
+  "name": "x402-agent-guard",
+  "version": "0.1.0",
+  "description": "Policy guard for autonomous crypto agents using x402-style payments, recurring merchant whitelists, and spend limits.",
+  "type": "module",
+  "bin": {
+    "x402-agent-guard": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/cli.js check examples/payment-request.json --policy examples/policy.json"
+  },
+  "keywords": [
+    "x402",
+    "crypto",
+    "payments",
+    "ai-agent",
+    "wallet",
+    "policy",
+    "stablecoin"
+  ],
+  "author": "Hades",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

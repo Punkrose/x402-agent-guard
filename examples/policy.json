@@ -1,0 +1,11 @@
+{
+  "dailyLimit": "25.00",
+  "recurringRequiresWhitelist": true,
+  "whitelistedMerchants": {
+    "api.vendor.example": {
+      "monthlyLimit": "10.00",
+      "allowedCurrencies": ["USDC"],
+      "allowedChains": ["base"]
+    }
+  }
+}

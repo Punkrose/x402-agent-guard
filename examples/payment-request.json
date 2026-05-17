@@ -1,0 +1,8 @@
+{
+  "merchant": "api.vendor.example",
+  "kind": "recurring",
+  "amount": "2.50",
+  "currency": "USDC",
+  "chain": "base",
+  "purpose": "monthly API access"
+}
